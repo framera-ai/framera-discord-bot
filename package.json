@@ -1,0 +1,39 @@
+{
+  "name": "framera-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Discord bot with a /film slash command that makes AI films with the Framera API.",
+  "author": "Framera AI <hello@framera.ai> (https://framera.ai)",
+  "license": "MIT",
+  "homepage": "https://developer.framera.ai/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/framera-ai/framera-discord-bot.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "dev": "npm run build && node dist/index.js",
+    "register": "npm run build && node dist/register-commands.js",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@framera/sdk": "1.0.2",
+    "discord.js": "14.28.1",
+    "dotenv": "16.6.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.7",
+    "eslint": "10.16.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "3.2.7"
+  }
+}
